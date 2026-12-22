@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">باتسو جريل</string>
+    <string name="title_activity_main">باتسو جريل</string>
+    <string name="package_name">app.patsogrill.food</string>
+    <string name="custom_url_scheme">app.patsogrill.food</string>
+</resources>

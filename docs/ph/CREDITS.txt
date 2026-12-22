@@ -1,0 +1,26 @@
+Logo: supplied by the restaurant (client material), used for their own prototype.
+Menu photos from Wikimedia Commons:
+grill_rice: Arabic MixedGrill.JPG · Jpatokal · CC BY-SA 4.0
+kebab: Lula kebab 2.jpg · Lesya Dolyk · CC BY-SA 2.0
+awsal: Shashlik.jpg · Igorevich · Public domain
+kofta: Kafta shish kebab and grilled vegetables on salad - Cambridge, MA.jpg · Daderot · CC0
+chops: Grilled Lamb Chop (9152469676).jpg · Charles Haynes · CC BY-SA 2.0
+tawook_plate: Chicken Çöp Kebab Platter - Lavash 2025-12-26.jpg · Andy Li · CC0
+mixed: Iraqi Mixed Grill Platter with Traditional Accompaniments.jpg · Abdulsalam Al Dabbagh · CC BY-SA 4.0
+hero_grill: Shish kebab on grill.jpg · Roger Ta · CC BY 2.0
+bbq_chicken: Chicken BBQ.jpg · orchidgalore · CC BY 2.0
+chicken_breast: Tawook breast platter.jpg · Marwan · CC BY-SA 4.0
+wings: Buffalo wings-01.jpg · Clotee Pridgen Allochuku · CC BY 2.0
+tawook: Tavuk Şiş.jpg · Garrett Ziegler · CC BY-SA 4.0
+wrap: Chicken Çöp Shish - Lavash 2023-12-13.jpg · Andy Li · CC0
+burger: Cheeseburger.jpg · Renee Comet · Public domain
+hummus: Lebanese style hummus.jpg · Beyrouthhh · CC BY 3.0
+mutabal: Baba Ganoush 05of05 (8735238183).jpg · Breville USA · CC BY 2.0
+tabbouleh: Tabouleh 1.JPG · Miansari66 · CC0
+fattoush: Fattoush mixed-salad.jpg · Arousing Appetites · CC BY-SA 3.0
+fries: French Fries.JPG · StockSnap · CC0
+fire_chops: Lamb chops on the barbecue 07.jpg · domdomegg · CC BY 4.0
+kgrill: 098lr JWGB.jpg · JimmysWG · CC BY-SA 3.0
+People and restaurant photos (kitchen, kitchen2, chef, rest, drv2-4, cus1-4): CC0 via StockSnap / rawpixel.
+Icons: Fluent Emoji 3D (MIT, Microsoft). Font: Cairo (OFL).
+Photos are cropped and colour-adjusted for the prototype.
